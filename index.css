@@ -1,0 +1,480 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+/* =========================
+   GLOBAL
+========================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #f5f5f5;
+  color: #222;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+nav {
+  width: 100%;
+  padding: 18px 8%;
+  background: #111;
+  color: white;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo h1 {
+  font-size: 28px;
+}
+
+nav ul {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+nav ul a {
+  color: white;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+nav ul a:hover {
+  color: orange;
+}
+
+#login {
+  padding: 10px 18px;
+  background: rgb(10, 92, 92);
+  color: white;
+  border-radius: 5px;
+  font-weight: 600;
+}
+
+/* =========================
+   LOGIN PAGE
+========================= */
+.loginPage {
+  width: 320px;
+  margin: 30px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.loginPage input {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+#loged {
+  background: orange;
+  color: white;
+  padding: 12px;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+.main {
+  width: 100%;
+  min-height: 90vh;
+  padding: 50px 8%;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+
+  background: white;
+}
+
+.main-text {
+  flex: 1;
+}
+
+.main-text h1 {
+  font-size: 55px;
+  margin-bottom: 15px;
+}
+
+.main-text h2 {
+  font-size: 38px;
+  color: orange;
+  margin-bottom: 20px;
+}
+
+.main-text p {
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
+
+.main-text button {
+  padding: 14px 30px;
+  background: rgb(5, 83, 83);
+  color: white;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+.main img {
+  width: 450px;
+}
+
+/* =========================
+   COMMON HEADINGS
+========================= */
+.head {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.head h1 {
+  font-size: 38px;
+}
+
+.head span {
+  color: rgb(4, 60, 60);
+}
+
+/* =========================
+   PRODUCTS
+========================= */
+.cloth {
+  padding: 70px 8%;
+}
+
+.card {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.trend {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: 0.3s;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.trend:hover {
+  transform: translateY(-5px);
+}
+
+.trend img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+}
+
+.cardtext {
+  padding: 20px;
+}
+
+.cardtext p {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.cardtext h2 {
+  margin-bottom: 12px;
+}
+
+.cardtext i {
+  color: orange;
+  margin-bottom: 15px;
+}
+
+.cardtext button {
+  width: 100%;
+  padding: 12px;
+  background: rgb(4, 74, 74);
+  color: white;
+  border-radius: 5px;
+  margin-top: 15px;
+}
+
+/* =========================
+   BLOG
+========================= */
+.read {
+  padding: 70px 8%;
+  background: white;
+}
+
+.blog {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+
+.blogCard {
+  background: #f9f9f9;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.blogCard img {
+  height: 300px;
+  width: 100%;
+  object-fit: cover;
+}
+
+.blogText {
+  padding: 20px;
+}
+
+.blogText h2 {
+  margin-bottom: 15px;
+}
+
+.blogText p {
+  margin-bottom: 20px;
+  line-height: 1.7;
+}
+
+.blogText a {
+  background: rgb(4, 56, 56);
+  color: white;
+  padding: 10px 18px;
+  border-radius: 5px;
+}
+
+/* =========================
+   REVIEWS
+========================= */
+.review {
+  padding: 70px 8%;
+}
+
+.customer {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.customer .review {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.customer .review img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  margin: auto;
+  margin-bottom: 20px;
+}
+
+.customer .review p {
+  line-height: 1.7;
+  margin-bottom: 15px;
+}
+
+.customer .review i {
+  color: orange;
+}
+
+/* =========================
+   CONTACT
+========================= */
+.contact {
+  padding: 70px 8%;
+  background: white;
+}
+
+.contactPage {
+  max-width: 500px;
+  margin: auto;
+  text-align: center;
+}
+
+.contactPage input {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 18px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+#sumbit {
+  width: 100%;
+  padding: 14px;
+  background: rgb(13, 61, 61);
+  color: white;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+/* =========================
+   FOOTER
+========================= */
+.footer {
+  background: rgb(5, 57, 5);
+  color: white;
+  padding: 60px 8%;
+
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+.footer .text h2 {
+  margin-bottom: 20px;
+}
+
+.footer .text p,
+.footer .text a {
+  margin-bottom: 10px;
+  color: #ddd;
+  display: block;
+}
+
+.footer i {
+  color: orange;
+  margin-right: 10px;
+}
+
+/* =========================
+   TABLET RESPONSIVE
+========================= */
+@media (max-width: 992px) {
+  .main {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .main img {
+    width: 350px;
+  }
+
+  .card {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .customer {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .main-text h1 {
+    font-size: 38px;
+  }
+
+  .main-text h2 {
+    font-size: 28px;
+  }
+
+  .card,
+  .blog,
+  .customer,
+  .footer {
+    grid-template-columns: 1fr;
+  }
+
+  .trend img {
+    height: auto;
+  }
+
+  .blogCard img {
+    height: auto;
+  }
+
+  .head h1 {
+    font-size: 28px;
+  }
+}
+
+/* =========================
+   SMALL MOBILE
+========================= */
+@media (max-width: 480px) {
+  .main {
+    padding: 30px 5%;
+  }
+
+  .cloth,
+  .read,
+  .review,
+  .contact {
+    padding: 50px 5%;
+  }
+
+  .main-text h1 {
+    font-size: 30px;
+  }
+
+  .main-text h2 {
+    font-size: 22px;
+  }
+
+  nav {
+    padding: 15px 5%;
+  }
+
+  .logo h1 {
+    font-size: 22px;
+  }
+
+  .loginPage {
+    width: 90%;
+  }
+}
